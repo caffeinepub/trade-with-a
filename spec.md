@@ -1,11 +1,16 @@
 # Specification
 
 ## Summary
-**Goal:** Add a contact email and phone number to the Customer Support section and the Footer of the Trade With A website.
+**Goal:** Add a dedicated "Liquidity Concept" section to the Trade With A homepage that educates visitors on core liquidity concepts taught in the course.
 
 **Planned changes:**
-- Display email address `ma7129589@gmail.com` as a clickable `mailto:` link in the Customer Support section and the Footer.
-- Display phone number `+923414051132` as a clickable `tel:` link in the Customer Support section and the Footer.
-- Style both contact details consistently with the existing dark navy and gold theme.
+- Add a "Liquidity Concept" section to the homepage, positioned within or adjacent to the Educational Resources section
+- Include an introductory paragraph explaining what liquidity is in Forex trading
+- Display at least 4 styled sub-topic cards covering: Liquidity Pools, Buy-Side & Sell-Side Liquidity, Liquidity Grabs/Sweeps, and Smart Money Concepts (SMC)
+- Add a visual chart diagram illustrating liquidity zones on a price chart using the generated image
+- Include a "Why Liquidity Matters" callout block explaining the trading edge liquidity knowledge provides
+- Add a call-to-action button prompting visitors to enroll in or learn more about the course
+- Style all elements with the existing dark navy background, gold/amber accent borders, glow effects, and clean sans-serif typography
+- Ensure the section is fully responsive on mobile and desktop
 
-**User-visible outcome:** Visitors can see and click the contact email and phone number in both the Customer Support section and the Footer to quickly get in touch.
+**User-visible outcome:** Visitors to the Trade With A homepage can read about core liquidity concepts through a visually consistent, informative section with topic cards, a chart diagram, a callout block, and a course call-to-action.

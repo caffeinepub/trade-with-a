@@ -1,30 +1,36 @@
 {
   "kind": "implementation_plan",
   "version": "1.0",
-  "title": "Add contact email and phone number to the website",
+  "title": "Add Liquidity Concept Section to Educational Content",
   "requirements": [
     {
-      "id": "REQ-10",
-      "summary": "Display contact email and phone number in Customer Support section and Footer with clickable links styled consistently with the dark navy and gold theme",
+      "id": "REQ-13",
+      "summary": "Add a dedicated Liquidity Concept section to the website explaining core liquidity concepts taught in the Trade With A course, with styled cards, visual diagram, callout block, and course CTA",
       "acceptanceCriteria": [
-        "The email address ma7129589@gmail.com is visibly displayed in the Customer Support section.",
-        "The phone number +923414051132 is visibly displayed in the Customer Support section.",
-        "The email address ma7129589@gmail.com is visibly displayed in the Footer.",
-        "The phone number +923414051132 is visibly displayed in the Footer.",
-        "The email is rendered as a clickable mailto: link.",
-        "The phone number is rendered as a clickable tel: link.",
-        "Both contact details are styled consistently with the existing dark navy and gold theme."
+        "A 'Liquidity Concept' section is visible on the homepage, positioned within or adjacent to the Educational Resources section.",
+        "The section includes an introductory paragraph explaining liquidity in Forex trading.",
+        "At least 4 sub-topic cards are displayed covering Liquidity Pools, Buy/Sell-Side Liquidity, Liquidity Sweeps, and Smart Money Concepts.",
+        "A visual placeholder (SVG or styled div) illustrates liquidity zones on a price chart.",
+        "A 'Why Liquidity Matters' callout block is present with a brief explanation.",
+        "A call-to-action button or link related to the course is included.",
+        "All elements use the dark navy background with gold/amber accent colors, consistent with the existing theme.",
+        "The section is fully responsive on mobile and desktop."
       ],
       "file_operations": [
         {
-          "path": "frontend/src/components/CustomerSupport.tsx",
-          "operation": "modify",
-          "description": "Add the contact email (ma7129589@gmail.com) and phone number (+923414051132) to the Customer Support section. Display them as clickable links (mailto: and tel:) in a dedicated contact information area above or alongside the existing support channel cards. Style the links consistently with the dark navy and gold theme using the existing utility classes."
+          "path": "frontend/src/components/LiquidityConcept.tsx",
+          "operation": "create",
+          "description": "Create a new LiquidityConcept component that renders a full section explaining liquidity concepts in Forex trading. Include: (1) an introductory paragraph explaining what liquidity is in Forex, (2) a responsive grid of at least 4 topic cards covering Liquidity Pools, Buy-Side & Sell-Side Liquidity, Liquidity Grabs/Sweeps, and Smart Money Concepts (SMC), each with an icon, title, and brief description, (3) integrate the generated image frontend/public/assets/generated/liquidity-concept-chart.dim_800x400.png as a visual diagram showing liquidity zones on a price chart, (4) a 'Why Liquidity Matters' callout block with amber/gold border and glow effect explaining the trader's edge, and (5) a CTA button prompting visitors to learn more about the course. Style consistently with the dark navy/gold theme using Tailwind classes (bg-navy-900, text-gold-400, border-gold-500, shadow-gold-glow, etc.) and ensure full responsiveness."
         },
         {
-          "path": "frontend/src/components/Footer.tsx",
+          "path": "frontend/src/App.tsx",
           "operation": "modify",
-          "description": "Add the contact email (ma7129589@gmail.com) and phone number (+923414051132) to the Footer component. Insert a contact information section or integrate them into the existing footer layout. Render the email as a clickable mailto: link and the phone number as a clickable tel: link. Apply styling consistent with the dark navy and gold theme using existing footer text styling."
+          "description": "Import the new LiquidityConcept component and wire it into the page composition. Place it immediately after the EducationalResources section and before the SecurityTrust section to ensure it is visible within the educational content flow on the homepage."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Add any additional utility classes or custom CSS animations needed for the LiquidityConcept section if the existing gold-glow, navy-gradient, and card-hover utilities are insufficient. Ensure consistency with the existing dark navy/gold theme tokens."
         }
       ]
     }

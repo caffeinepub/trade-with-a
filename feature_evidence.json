@@ -2,11 +2,12 @@
   "kind": "feature_evidence_report",
   "features": [
     {
-      "featureId": "feature-add-the-contact-email-address-ma7129589-gmail-com-and-phone-number-923414051132-to-the-customer-support-section-and-the-footer-display-them-as-visible-styled-contact-details-alongside-any-existing-support-information",
-      "featureTitle": "Add the contact email address (ma7129589@gmail.com) and phone number (+923414051132) to the Customer Support section and the Footer. Display them as visible, styled contact details alongside any existing support information.",
+      "featureId": "feature-add-a-dedicated-liquidity-concept-section-to-the-website-that-explains-the-core-liquidity-concepts-taught-in-the-trade-with-a-course-the-section-should-include-1-an-introductory-explanation-of-what-liquidity-is-in-forex-trading-2-key-sub-topics-as-styled-cards-or-tiles-covering-concepts-such-as-liquidity-pools-buy-side-sell-side-liquidity-liquidity-grabs-sweeps-smart-money-concepts-smc-and-how-institutional-traders-use-liquidity-3-a-visual-diagram-or-illustrative-graphic-placeholder-showing-liquidity-zones-on-a-price-chart-4-a-brief-why-liquidity-matters-callout-block-explaining-how-understanding-liquidity-gives-traders-an-edge-and-5-a-call-to-action-prompting-visitors-to-enroll-in-or-learn-more-about-the-course-style-the-section-consistently-with-the-existing-dark-navy-gold-theme-using-gold-amber-accent-borders-glow-effects-on-key-cards-and-clean-sans-serif-typography",
+      "featureTitle": "Add a dedicated 'Liquidity Concept' section to the website that explains the core liquidity concepts taught in the Trade With A course. The section should include: (1) an introductory explanation of what liquidity is in Forex trading, (2) key sub-topics as styled cards or tiles covering concepts such as Liquidity Pools, Buy-Side & Sell-Side Liquidity, Liquidity Grabs/Sweeps, Smart Money Concepts (SMC), and how institutional traders use liquidity, (3) a visual diagram or illustrative graphic placeholder showing liquidity zones on a price chart, (4) a brief 'Why Liquidity Matters' callout block explaining how understanding liquidity gives traders an edge, and (5) a call-to-action prompting visitors to enroll in or learn more about the course. Style the section consistently with the existing dark navy/gold theme, using gold/amber accent borders, glow effects on key cards, and clean sans-serif typography.",
       "files": [
-        "frontend/src/components/CustomerSupport.tsx",
-        "frontend/src/components/Footer.tsx"
+        "frontend/src/App.tsx",
+        "frontend/src/components/LiquidityConcept.tsx",
+        "frontend/src/index.css"
       ],
       "components": [
         "blob-storage@4.0.0",
@@ -17,7 +18,7 @@
         "github-export-icp-cli@1.0.0"
       ],
       "testIds": [
-        "REQ-10"
+        "REQ-13"
       ],
       "confidence": "high"
     }

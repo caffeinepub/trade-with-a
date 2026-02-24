@@ -126,4 +126,12 @@
         transform: translateY(-4px);
         box-shadow: 0 12px 40px oklch(var(--gold) / 0.15);
     }
+    /* Liquidity section utilities */
+    .liquidity-sweep-pulse {
+        animation: sweep-pulse 2s ease-in-out infinite;
+    }
+    @keyframes sweep-pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.5; }
+    }
 }

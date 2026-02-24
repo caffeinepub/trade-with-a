@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "projectStateVersion": 5,
+  "projectStateVersion": 11,
   "summary": "A professional Forex trading platform website called 'Trade With A' tailored for Pakistani traders. The platform offers Forex trading tools, educational resources, secure transactions, nationwide access across Pakistan, and customer support.",
   "architectural_notes": [
     "Target audience: Pakistani traders, both beginners and experienced investors",
@@ -8,6 +8,7 @@
   ],
   "known_issues": [],
   "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Forex price chart diagram showing buy-side and sell-side liquidity zones marked with horizontal lines, dark navy background with gold and red accent zone highlights (liquidity-concept-chart.dim_800x400.png)",
   "existing_features": [
     {
       "id": "feature-create-a-hero-homepage-section-that-prominently-displays-the-trade-with-a-brand-name-a-compelling-headline-about-empowering-pakistani-forex-traders-a-short-mission-statement-secure-transparent-and-innovative-solutions-that-make-global-currency-trading-accessible-to-everyone-and-a-primary-call-to-action-button-e-g-get-started",
@@ -80,6 +81,30 @@
         "REQ-10"
       ],
       "version": 1
+    },
+    {
+      "id": "feature-add-a-dedicated-featured-markets-highlight-section-to-the-homepage-that-prominently-showcases-two-trading-instruments-xauusd-gold-and-nasdaq-each-instrument-should-have-a-visually-distinct-highlight-card-featuring-the-instrument-name-a-brief-description-e-g-gold-the-world-s-most-trusted-safe-haven-asset-and-nasdaq-trade-top-us-tech-stocks-a-mock-placeholder-price-ticker-or-trend-indicator-and-a-gold-amber-accent-glow-or-border-to-make-them-stand-out-from-other-content-the-section-should-be-positioned-between-the-hero-and-what-we-offer-sections-and-maintain-the-dark-navy-gold-visual-theme",
+      "title": "Add a dedicated 'Featured Markets' highlight section to the homepage that prominently showcases two trading instruments: XAUUSD (Gold) and NASDAQ. Each instrument should have a visually distinct highlight card featuring the instrument name, a brief description (e.g., 'Gold — the world's most trusted safe-haven asset' and 'NASDAQ — trade top US tech stocks'), a mock/placeholder price ticker or trend indicator, and a gold/amber accent glow or border to make them stand out from other content. The section should be positioned between the Hero and What We Offer sections, and maintain the dark navy/gold visual theme.",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-integrate-a-live-real-time-price-feed-for-xauusd-gold-and-nasdaq-into-the-featured-markets-section-featuredmarkets-tsx-replace-the-current-mock-placeholder-price-values-with-live-prices-fetched-from-a-free-public-market-data-api-e-g-yahoo-finance-unofficial-endpoint-or-similar-cors-accessible-rest-api-poll-the-prices-at-a-regular-interval-e-g-every-10-30-seconds-so-the-displayed-values-stay-current-show-the-live-price-percentage-change-and-a-visual-up-down-trend-indicator-on-each-card-styled-consistently-with-the-existing-dark-navy-gold-theme-if-the-api-call-fails-or-is-loading-display-a-graceful-fallback-e-g-a-loading-spinner-or-last-known-value-with-a-refreshing-indicator",
+      "title": "Integrate a live/real-time price feed for XAUUSD (Gold) and NASDAQ into the Featured Markets section (FeaturedMarkets.tsx). Replace the current mock/placeholder price values with live prices fetched from a free public market data API (e.g., Yahoo Finance unofficial endpoint or similar CORS-accessible REST API). Poll the prices at a regular interval (e.g., every 10–30 seconds) so the displayed values stay current. Show the live price, percentage change, and a visual up/down trend indicator on each card, styled consistently with the existing dark navy/gold theme. If the API call fails or is loading, display a graceful fallback (e.g., a loading spinner or last known value with a 'refreshing' indicator).",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-dedicated-liquidity-concept-section-to-the-website-that-explains-the-core-liquidity-concepts-taught-in-the-trade-with-a-course-the-section-should-include-1-an-introductory-explanation-of-what-liquidity-is-in-forex-trading-2-key-sub-topics-as-styled-cards-or-tiles-covering-concepts-such-as-liquidity-pools-buy-side-sell-side-liquidity-liquidity-grabs-sweeps-smart-money-concepts-smc-and-how-institutional-traders-use-liquidity-3-a-visual-diagram-or-illustrative-graphic-placeholder-showing-liquidity-zones-on-a-price-chart-4-a-brief-why-liquidity-matters-callout-block-explaining-how-understanding-liquidity-gives-traders-an-edge-and-5-a-call-to-action-prompting-visitors-to-enroll-in-or-learn-more-about-the-course-style-the-section-consistently-with-the-existing-dark-navy-gold-theme-using-gold-amber-accent-borders-glow-effects-on-key-cards-and-clean-sans-serif-typography",
+      "title": "Add a dedicated 'Liquidity Concept' section to the website that explains the core liquidity concepts taught in the Trade With A course. The section should include: (1) an introductory explanation of what liquidity is in Forex trading, (2) key sub-topics as styled cards or tiles covering concepts such as Liquidity Pools, Buy-Side & Sell-Side Liquidity, Liquidity Grabs/Sweeps, Smart Money Concepts (SMC), and how institutional traders use liquidity, (3) a visual diagram or illustrative graphic placeholder showing liquidity zones on a price chart, (4) a brief 'Why Liquidity Matters' callout block explaining how understanding liquidity gives traders an edge, and (5) a call-to-action prompting visitors to enroll in or learn more about the course. Style the section consistently with the existing dark navy/gold theme, using gold/amber accent borders, glow effects on key cards, and clean sans-serif typography.",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "version": 1
     }
   ],
   "new_feature_requests": [
@@ -124,6 +149,24 @@
     {
       "id": "AR-15",
       "summary": "Add contact email (ma7129589@gmail.com) and phone number (+923414051132) to the website's contact/footer section.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-16",
+      "summary": "Add special highlight/feature section for XAUUSD (Gold) and NASDAQ trading instruments on the website.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-17",
+      "summary": "Display live/real-time current prices for XAUUSD (Gold) and NASDAQ in the Featured Markets section.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-18",
+      "summary": "Add a detailed 'Liquidity Concept' section to the website since the course is focused on liquidity concepts in Forex trading.",
       "reqIds": [],
       "status": "pending"
     }

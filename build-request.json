@@ -1,43 +1,48 @@
 {
   "kind": "build_request",
-  "title": "Add contact email and phone number to the website",
+  "title": "Add Liquidity Concept Section to Educational Content",
   "projectName": "Trade With A",
   "priority": "normal",
   "requirements": [
     {
-      "id": "REQ-10",
-      "text": "Add the contact email address (ma7129589@gmail.com) and phone number (+923414051132) to the Customer Support section and the Footer. Display them as visible, styled contact details alongside any existing support information.",
+      "id": "REQ-13",
+      "text": "Add a dedicated 'Liquidity Concept' section to the website that explains the core liquidity concepts taught in the Trade With A course. The section should include: (1) an introductory explanation of what liquidity is in Forex trading, (2) key sub-topics as styled cards or tiles covering concepts such as Liquidity Pools, Buy-Side & Sell-Side Liquidity, Liquidity Grabs/Sweeps, Smart Money Concepts (SMC), and how institutional traders use liquidity, (3) a visual diagram or illustrative graphic placeholder showing liquidity zones on a price chart, (4) a brief 'Why Liquidity Matters' callout block explaining how understanding liquidity gives traders an edge, and (5) a call-to-action prompting visitors to enroll in or learn more about the course. Style the section consistently with the existing dark navy/gold theme, using gold/amber accent borders, glow effects on key cards, and clean sans-serif typography.",
       "target": "frontend",
       "source": {
         "messageIds": [
           "msg-6"
         ],
         "quotes": [
-          "mail , ma7129589@gmail.com    and +923414051132   yeh mail or contact number b dal do is me"
+          "is me liquidity concept k bary me details add kro q k hmara course liquidity concept pr he"
         ]
       },
       "acceptanceCriteria": [
-        "The email address ma7129589@gmail.com is visibly displayed in the Customer Support section.",
-        "The phone number +923414051132 is visibly displayed in the Customer Support section.",
-        "The email address ma7129589@gmail.com is visibly displayed in the Footer.",
-        "The phone number +923414051132 is visibly displayed in the Footer.",
-        "The email is rendered as a clickable mailto: link.",
-        "The phone number is rendered as a clickable tel: link.",
-        "Both contact details are styled consistently with the existing dark navy and gold theme."
+        "A 'Liquidity Concept' section is visible on the homepage, positioned within or adjacent to the Educational Resources section.",
+        "The section includes an introductory paragraph explaining liquidity in Forex trading.",
+        "At least 4 sub-topic cards are displayed covering Liquidity Pools, Buy/Sell-Side Liquidity, Liquidity Sweeps, and Smart Money Concepts.",
+        "A visual placeholder (SVG or styled div) illustrates liquidity zones on a price chart.",
+        "A 'Why Liquidity Matters' callout block is present with a brief explanation.",
+        "A call-to-action button or link related to the course is included.",
+        "All elements use the dark navy background with gold/amber accent colors, consistent with the existing theme.",
+        "The section is fully responsive on mobile and desktop."
       ]
     }
   ],
   "constraints": [
     "Do not modify any files under frontend/src/hooks/ or frontend/src/components/ui.",
-    "Do not alter the backend schema or contact form submission logic."
+    "Maintain the existing dark navy/gold visual theme established across all other sections.",
+    "Do not alter the backend schema or Motoko actor."
   ],
   "nonGoals": [
-    "Adding any new backend endpoints or data models.",
-    "Changing the contact form fields or submission behavior.",
-    "Adding any social media or third-party communication integrations."
+    "Adding actual course enrollment or payment functionality.",
+    "Integrating a backend CMS or storing liquidity content in the canister.",
+    "Modifying the live price feed or FeaturedMarkets section.",
+    "Adding new navigation links beyond what is needed to link to this section."
   ],
   "imageRequirements": {
-    "required": [],
+    "required": [
+      "Forex price chart diagram showing buy-side and sell-side liquidity zones marked with horizontal lines, dark navy background with gold and red accent zone highlights (liquidity-concept-chart.dim_800x400.png)"
+    ],
     "edits": []
   }
 }
