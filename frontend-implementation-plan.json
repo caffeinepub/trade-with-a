@@ -1,0 +1,32 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Add contact email and phone number to the website",
+  "requirements": [
+    {
+      "id": "REQ-10",
+      "summary": "Display contact email and phone number in Customer Support section and Footer with clickable links styled consistently with the dark navy and gold theme",
+      "acceptanceCriteria": [
+        "The email address ma7129589@gmail.com is visibly displayed in the Customer Support section.",
+        "The phone number +923414051132 is visibly displayed in the Customer Support section.",
+        "The email address ma7129589@gmail.com is visibly displayed in the Footer.",
+        "The phone number +923414051132 is visibly displayed in the Footer.",
+        "The email is rendered as a clickable mailto: link.",
+        "The phone number is rendered as a clickable tel: link.",
+        "Both contact details are styled consistently with the existing dark navy and gold theme."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/CustomerSupport.tsx",
+          "operation": "modify",
+          "description": "Add the contact email (ma7129589@gmail.com) and phone number (+923414051132) to the Customer Support section. Display them as clickable links (mailto: and tel:) in a dedicated contact information area above or alongside the existing support channel cards. Style the links consistently with the dark navy and gold theme using the existing utility classes."
+        },
+        {
+          "path": "frontend/src/components/Footer.tsx",
+          "operation": "modify",
+          "description": "Add the contact email (ma7129589@gmail.com) and phone number (+923414051132) to the Footer component. Insert a contact information section or integrate them into the existing footer layout. Render the email as a clickable mailto: link and the phone number as a clickable tel: link. Apply styling consistent with the dark navy and gold theme using existing footer text styling."
+        }
+      ]
+    }
+  ]
+}

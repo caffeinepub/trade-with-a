@@ -1,0 +1,25 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-add-the-contact-email-address-ma7129589-gmail-com-and-phone-number-923414051132-to-the-customer-support-section-and-the-footer-display-them-as-visible-styled-contact-details-alongside-any-existing-support-information",
+      "featureTitle": "Add the contact email address (ma7129589@gmail.com) and phone number (+923414051132) to the Customer Support section and the Footer. Display them as visible, styled contact details alongside any existing support information.",
+      "files": [
+        "frontend/src/components/CustomerSupport.tsx",
+        "frontend/src/components/Footer.tsx"
+      ],
+      "components": [
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-10"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "frontend/src/index.css": "Global styles defining the dark navy/gold OKLCH design system with custom utility classes for gold accents, navy backgrounds, glow effects, and gradient helpers. Imports Inter and Playfair Display fonts.",
+  "frontend/tailwind.config.js": "Extended Tailwind config adding Inter/Playfair Display font families, gold and navy color tokens, custom box shadows, and fade-in-up/shimmer keyframe animations.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for the backend — useGetContactFormEntries (query) and useSubmitContactForm (mutation) with cache invalidation.",
+  "frontend/src/App.tsx": "Root application component that composes all page sections (Header, Hero, WhatWeOffer, TradingTools, EducationalResources, SecurityTrust, CustomerSupport, Footer) with a Sonner Toaster.",
+  "frontend/src/components/Header.tsx": "Sticky navigation header with scroll-aware background, logo, desktop nav links, mobile hamburger menu, and a gold \"Get Started\" CTA button.",
+  "frontend/src/components/Hero.tsx": "Full-screen hero section with hero banner background image, gold glow overlay, brand headline, mission statement, dual CTA buttons, and animated stats row.",
+  "frontend/src/components/WhatWeOffer.tsx": "Five-card service grid section showcasing Forex tools, education, security, nationwide access, and customer support, plus a CTA card.",
+  "frontend/src/components/TradingTools.tsx": "Two-column section with six feature highlights (charting, real-time data, strategies, analytics, execution, tracking) alongside the trading tools preview image with live ticker overlays.",
+  "frontend/src/components/EducationalResources.tsx": "Educational section with a beginner intro banner and four resource cards (Forex intro, technical analysis, market report, risk management) with topic tags and duration.",
+  "frontend/src/components/SecurityTrust.tsx": "Six-item security trust grid with highlight badges (encryption, transparency, compliance, infrastructure, KYC, reputation) and a closing trust banner.",
+  "frontend/src/components/CustomerSupport.tsx": "Contact section with direct contact info cards (clickable email mailto: and phone tel: links), three support channel cards, and a fully wired contact form with loading/success states.",
+  "frontend/src/components/Footer.tsx": "Footer with brand logo, tagline, clickable email and phone contact links, social icons, two-column navigation, copyright notice, and caffeine.ai attribution with UTM tracking."
+}

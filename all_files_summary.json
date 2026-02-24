@@ -1,0 +1,23 @@
+{
+  "backend/main.mo": "Motoko actor that stores and manages contact form entries (name, email, message, timestamp) with query and update functions to submit and retrieve entries, plus a blob storage mixin.",
+  "feature_evidence.json": "Feature evidence report mapping the contact email and phone number addition feature to the CustomerSupport and Footer components, with associated test and component metadata.",
+  "frontend-file-summaries.txt": "JSON document containing one-sentence summaries of each frontend source file, describing their roles in the dark navy/gold trading platform UI.",
+  "frontend/index.css": "Tailwind base CSS file defining OKLCH-based CSS custom properties for light and dark theme tokens (colors, borders, radius, chart colors, sidebar).",
+  "frontend/index.html": "Minimal HTML entry point titled 'Trade With A' that mounts the React app at the #root div and loads the main TSX module.",
+  "frontend/src/App.tsx": "Root React component that assembles all page sections (Header, Hero, WhatWeOffer, TradingTools, EducationalResources, SecurityTrust, CustomerSupport, Footer) with a Sonner toast provider.",
+  "frontend/src/components/CustomerSupport.tsx": "Customer support section featuring clickable email/phone contact cards, three support channel cards, and a wired contact form that submits via the useSubmitContactForm mutation with toast feedback.",
+  "frontend/src/components/EducationalResources.tsx": "Educational resources section displaying a beginner intro banner and four resource cards (Forex intro, technical analysis, market report, risk management) with badges, topics, and duration.",
+  "frontend/src/components/Footer.tsx": "Site footer with brand logo, tagline, clickable email (ma7129589@gmail.com) and phone (+923414051132) links, social icons, two-column navigation, and a copyright/attribution bar.",
+  "frontend/src/components/Header.tsx": "Responsive fixed navigation header with scroll-aware styling, smooth-scroll nav links, and a mobile hamburger menu for the Trade With A platform.",
+  "frontend/src/components/Hero.tsx": "Full-screen hero section with a background image, headline, mission statement, CTA buttons, and summary stats for the landing page.",
+  "frontend/src/components/SecurityTrust.tsx": "Security section displaying six trust/feature cards covering encryption, transparency, compliance, infrastructure, KYC, and trader count.",
+  "frontend/src/components/TradingTools.tsx": "Section showcasing six professional trading tool features (charting, real-time data, strategies, analytics, execution, tracking) in a two-column layout with an image.",
+  "frontend/src/components/WhatWeOffer.tsx": "Services section rendering five offering cards (trading tools, education, security, nationwide access, support) in a responsive grid layout.",
+  "frontend/src/hooks/useActor.ts": "Custom React hook that creates and caches an ICP backend actor (authenticated or anonymous) using React Query, invalidating dependent queries whenever the actor changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Provides a React context and hook for Internet Identity authentication on the ICP platform, managing login state, identity persistence, and AuthClient lifecycle.",
+  "frontend/src/hooks/useQueries.ts": "Defines React Query hooks for fetching contact form entries and submitting new contact form data via the backend actor.",
+  "frontend/src/index.css": "Global stylesheet that imports fonts, configures Tailwind layers, and defines a dark navy/gold OKLCH color theme with custom utility classes.",
+  "frontend/src/main.tsx": "Application entry point that mounts the React app wrapped with QueryClientProvider and InternetIdentityProvider.",
+  "frontend/tailwind.config.js": "Tailwind CSS configuration extending the default theme with custom OKLCH-based color tokens (gold, navy), typography, container queries, and animation plugins.",
+  "project_state.json": "Tracks the project state and feature list for 'Trade With A', a Forex trading platform website targeting Pakistani traders, including implemented sections like Hero, Services, Tools, Education, and Security."
+}

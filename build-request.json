@@ -1,0 +1,43 @@
+{
+  "kind": "build_request",
+  "title": "Add contact email and phone number to the website",
+  "projectName": "Trade With A",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-10",
+      "text": "Add the contact email address (ma7129589@gmail.com) and phone number (+923414051132) to the Customer Support section and the Footer. Display them as visible, styled contact details alongside any existing support information.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-6"
+        ],
+        "quotes": [
+          "mail , ma7129589@gmail.com    and +923414051132   yeh mail or contact number b dal do is me"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The email address ma7129589@gmail.com is visibly displayed in the Customer Support section.",
+        "The phone number +923414051132 is visibly displayed in the Customer Support section.",
+        "The email address ma7129589@gmail.com is visibly displayed in the Footer.",
+        "The phone number +923414051132 is visibly displayed in the Footer.",
+        "The email is rendered as a clickable mailto: link.",
+        "The phone number is rendered as a clickable tel: link.",
+        "Both contact details are styled consistently with the existing dark navy and gold theme."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not modify any files under frontend/src/hooks/ or frontend/src/components/ui.",
+    "Do not alter the backend schema or contact form submission logic."
+  ],
+  "nonGoals": [
+    "Adding any new backend endpoints or data models.",
+    "Changing the contact form fields or submission behavior.",
+    "Adding any social media or third-party communication integrations."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}
